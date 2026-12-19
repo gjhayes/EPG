@@ -1,0 +1,120 @@
+{
+  "generated_at": "2026-12-19 16:13:01 UTC",
+  "sources": [
+    {
+      "id": "manual_overlay",
+      "name": "Manual EPG overlay",
+      "country": "ALL",
+      "status": "ok",
+      "channels": 0,
+      "programmes": 0,
+      "cached": false,
+      "error": ""
+    },
+    {
+      "id": "epg_pw_au",
+      "name": "epg.pw Australia",
+      "country": "AU",
+      "status": "cached",
+      "channels": 207,
+      "programmes": 13641,
+      "cached": true,
+      "error": ""
+    },
+    {
+      "id": "epg_pw_gb",
+      "name": "epg.pw United Kingdom",
+      "country": "GB",
+      "status": "cached",
+      "channels": 749,
+      "programmes": 42151,
+      "cached": true,
+      "error": ""
+    },
+    {
+      "id": "epg_pw_us",
+      "name": "epg.pw United States",
+      "country": "US",
+      "status": "cached",
+      "channels": 5550,
+      "programmes": 445286,
+      "cached": true,
+      "error": ""
+    },
+    {
+      "id": "epg_pw_ca",
+      "name": "epg.pw Canada",
+      "country": "CA",
+      "status": "cached",
+      "channels": 696,
+      "programmes": 54355,
+      "cached": true,
+      "error": ""
+    }
+  ],
+  "output_files": [
+    {
+      "filename": "epg.xml.gz",
+      "channels": 7643,
+      "programmes": 555433,
+      "size_mb": 30.67
+    },
+    {
+      "filename": "epg_slim.xml.gz",
+      "channels": 441,
+      "programmes": 25995,
+      "size_mb": 1.28
+    },
+    {
+      "filename": "epg_AU.xml.gz",
+      "channels": 217,
+      "programmes": 13504,
+      "size_mb": 0.7
+    },
+    {
+      "filename": "epg_CA.xml.gz",
+      "channels": 798,
+      "programmes": 53919,
+      "size_mb": 2.63
+    },
+    {
+      "filename": "epg_GB.xml.gz",
+      "channels": 939,
+      "programmes": 41834,
+      "size_mb": 1.82
+    },
+    {
+      "filename": "epg_US.xml.gz",
+      "channels": 5689,
+      "programmes": 446176,
+      "size_mb": 25.76
+    }
+  ],
+  "offset_checks": [
+    {
+      "name": "GB base batch \u2014 BBC One: BBC News 18:00 UK",
+      "status": "pass",
+      "detail": "expected 18:00 Europe/London; saw 01:10, 01:15, 06:00, 13:00, 16:50, 17:40, 18:00, 22:00"
+    },
+    {
+      "name": "GB 12xxx batch \u2014 BBC One London: BBC News 18:00 UK",
+      "status": "pass",
+      "detail": "expected 18:00 Europe/London; saw 01:10, 01:15, 06:00, 13:00, 16:50, 17:40, 18:00, 22:00"
+    },
+    {
+      "name": "GB 12xxx batch \u2014 CNBC: Squawk on the Street 09:00 ET",
+      "status": "pass",
+      "detail": "expected 09:00 America/New_York; saw 09:00, 09:30, 10:00, 10:30, 11:00, 11:30"
+    },
+    {
+      "name": "AU \u2014 ABC TV: ABC News 19:00 Sydney",
+      "status": "pass",
+      "detail": "expected 19:00 Australia/Sydney; saw 09:00, 12:00, 19:00"
+    },
+    {
+      "name": "US \u2014 CNBC: Squawk on the Street 09:00 ET",
+      "status": "skipped",
+      "detail": "no matching programmes in feed window"
+    }
+  ]
+}
